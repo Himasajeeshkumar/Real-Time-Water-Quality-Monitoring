@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+!.env.example
+.venv/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database & runtime data
+*.db
+*.sqlite
+*.sqlite3
+water_quality_analytics.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary logs
+*.log
+
+
+# SWaT datasets - keep locally, do not upload
+datasets/
+
+# Runtime files
+logs/
+.stream_buffer.jsonl
+
+# Environment secrets
+.env
+!.env.example
+
+# Python test cache
+.pytest_cache/
+.coverage
+
+# Keep trained model
+# models/swat_random_forest.joblib
+

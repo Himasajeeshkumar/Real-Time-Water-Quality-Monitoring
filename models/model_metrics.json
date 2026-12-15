@@ -1,0 +1,147 @@
+{
+    "accuracy": 0.9723068316031578,
+    "precision": 0.9475203204146543,
+    "recall": 1.0,
+    "f1_score": 0.9730530772720399,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+        [
+            15196,
+            891
+        ],
+        [
+            0,
+            16087
+        ]
+    ],
+    "classification_report": {
+        "Normal": {
+            "precision": 1.0,
+            "recall": 0.9446136632063157,
+            "f1-score": 0.9715180769107822,
+            "support": 16087.0
+        },
+        "Attack": {
+            "precision": 0.9475203204146543,
+            "recall": 1.0,
+            "f1-score": 0.9730530772720399,
+            "support": 16087.0
+        },
+        "accuracy": 0.9723068316031578,
+        "macro avg": {
+            "precision": 0.9737601602073271,
+            "recall": 0.9723068316031578,
+            "f1-score": 0.9722855770914111,
+            "support": 32174.0
+        },
+        "weighted avg": {
+            "precision": 0.9737601602073271,
+            "recall": 0.9723068316031578,
+            "f1-score": 0.9722855770914111,
+            "support": 32174.0
+        }
+    },
+    "top_features": [
+        {
+            "feature": "AIT501",
+            "importance": 0.13743600296613523
+        },
+        {
+            "feature": "AIT201",
+            "importance": 0.12538228894037393
+        },
+        {
+            "feature": "AIT504",
+            "importance": 0.0811892827964656
+        },
+        {
+            "feature": "FIT501",
+            "importance": 0.06407373582834634
+        },
+        {
+            "feature": "AIT202",
+            "importance": 0.05879790080089729
+        },
+        {
+            "feature": "PIT502",
+            "importance": 0.05831623334909509
+        },
+        {
+            "feature": "FIT401",
+            "importance": 0.0582024069702555
+        },
+        {
+            "feature": "FIT601",
+            "importance": 0.05174148278012217
+        },
+        {
+            "feature": "PIT503",
+            "importance": 0.0513960488198653
+        },
+        {
+            "feature": "DPIT301",
+            "importance": 0.03613675970369799
+        },
+        {
+            "feature": "FIT502",
+            "importance": 0.03474276424429933
+        },
+        {
+            "feature": "PIT501",
+            "importance": 0.03155796406102698
+        },
+        {
+            "feature": "AIT503",
+            "importance": 0.024061952498114852
+        },
+        {
+            "feature": "FIT301",
+            "importance": 0.020945916896572693
+        },
+        {
+            "feature": "AIT402",
+            "importance": 0.02073140524713541
+        },
+        {
+            "feature": "FIT503",
+            "importance": 0.02050915135541093
+        },
+        {
+            "feature": "LIT101",
+            "importance": 0.018156191083203085
+        },
+        {
+            "feature": "FIT504",
+            "importance": 0.01588950122268072
+        },
+        {
+            "feature": "LIT301",
+            "importance": 0.011920282368185034
+        },
+        {
+            "feature": "LIT401",
+            "importance": 0.011543781589257573
+        }
+    ],
+    "train_samples": 76468,
+    "test_samples": 32174,
+    "feature_count": 51,
+    "evaluation_strategy": "Chronological Holdout (70% Train, 30% Test, 300s Gap)",
+    "inference_latency_benchmark": {
+        "num_trials": 1000,
+        "numpy_array_latency_ms": {
+            "mean": 32.18010350011173,
+            "median": 30.21265000279527,
+            "std": 6.985024435887378,
+            "p95": 42.86441000222112,
+            "p99": 50.34509799312217
+        },
+        "dataframe_latency_ms": {
+            "mean": 34.22436749977351,
+            "median": 31.365150003693998,
+            "std": 8.762065181602116,
+            "p95": 51.19704500320949,
+            "p99": 64.66760900715597
+        }
+    }
+}
